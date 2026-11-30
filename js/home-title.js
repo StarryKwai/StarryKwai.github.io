@@ -1,0 +1,1 @@
+"use strict";!function(){function e(){var e,t=document.querySelector("#recent-posts");t&&!t.querySelector(".home-heading")&&((e=document.createElement("h1")).className="home-heading",e.textContent="主要作品",t.insertBefore(e,t.firstChild))}e(),document.addEventListener("pjax:complete",e)}();
