@@ -1,0 +1,1 @@
+"use strict";!function(){function e(){var e,n=document.getElementById("page-header");n&&(e=window.scrollY||document.documentElement.scrollTop||0,n.classList.toggle("nav-scrolled",0<e))}window.addEventListener("scroll",e,{passive:!0}),document.addEventListener("pjax:complete",e),window.addEventListener("pageshow",e),e()}();
